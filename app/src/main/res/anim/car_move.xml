@@ -1,0 +1,19 @@
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- La voiture démarre de plus loin et accélère -->
+    <translate
+        android:duration="1500"
+        android:fromYDelta="1200"
+        android:toYDelta="0"
+        android:interpolator="@android:anim/accelerate_interpolator" />
+
+    <!-- Petit effet de zoom pour donner de la profondeur -->
+    <scale
+        android:fromXScale="0.8"
+        android:toXScale="1.1"
+        android:fromYScale="0.8"
+        android:toYScale="1.1"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:duration="1500"
+        android:interpolator="@android:anim/decelerate_interpolator" />
+</set>
